@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+coverage/
+.DS_Store
+*.tsbuildinfo
+.env*
+.sites-runtime/
+.qodo/
+.pnpm-store/
+.pnpm-temp/
+.sites-artifacts/
+.sites-checkout/
+.openai/
