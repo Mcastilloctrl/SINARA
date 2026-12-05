@@ -27,7 +27,7 @@ pnpm build
 
 Next.js exporta el sitio estático y las páginas de detalle a `out/`. El contenido público está centralizado en `data/site-content.ts` y tipado en `types/index.ts`. Los contratos para una futura API o CMS están preparados en `types/cms.ts`. Las ilustraciones en `components/Artwork.tsx` son conceptos visuales: sustitúyelas por fotografías autorizadas de las instalaciones antes de presentar imágenes reales del centro.
 
-La dirección, el teléfono, el correo, las redes sociales, los datos de tecnología y el contenido clínico detallado están marcados como pendientes porque SINARA aún no los ha proporcionado. No hay formularios de captación, citas, inicio de sesión ni diagnóstico.
+La sección de contacto muestra una dirección, un teléfono, un correo y un perfil social ficticios, identificados como datos de demostración. El correo utiliza el dominio reservado `.example` y los datos se muestran como texto. Los datos oficiales de contacto, de tecnología y el contenido clínico detallado siguen pendientes de confirmación por SINARA. No hay formularios de captación, citas, inicio de sesión ni diagnóstico.
 
 ## GitHub Pages
 
