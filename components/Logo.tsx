@@ -11,7 +11,7 @@ export function Logo({ className = "" }: { className?: string }) {
     <Link className={`brand ${className}`} href="/" aria-label="SINARA, inicio">
       <Isotipo className="brand-isotipo" decorative />
       <span className="brand-type">
-        <span className="brand-word">SINARA</span>
+        <Image className="brand-logo" src={publicAsset("/sinara-logo.png")} alt="" width={1905} height={825} />
         <span className="brand-caption">Centro de Rehabilitación Neuro-Motriz</span>
       </span>
     </Link>
