@@ -21,7 +21,7 @@ export function SpecialtiesPage() {
       </div>
       <div className="specialty-grid">
         {specialties.map((item, index) => <div className="specialty-cell" key={item.id} style={{ animationDelay: `${index * 60}ms` }}>
-          <ItemCard item={item} locale={locale} actionLabel={t.detailLink} />
+          <ItemCard item={item} locale={locale} />
         </div>)}
       </div>
     </div>

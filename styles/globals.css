@@ -201,15 +201,13 @@ a.item-card:hover .item-card-icon { color: var(--paper); background: var(--olive
 .technology-copy .section-heading :is(h1, h2) { max-width: 480px; }
 .technology-note { display: flex; align-items: center; gap: 10px; margin: 28px 0 0; color: var(--terracotta); font-size: 11px; }
 .technology-list { position: relative; z-index: 1; border-top: 1px solid var(--hairline); }
-.technology-card { min-height: 128px; display: grid; grid-template-columns: 26px 46px 1fr 24px; align-items: center; gap: 16px; border-bottom: 1px solid var(--hairline); transition: padding .25s, background .25s; }
-.technology-card:hover { padding-inline: 12px; background: #f5f0e7; }
+.technology-card { min-height: 128px; display: grid; grid-template-columns: 26px 46px 1fr; align-items: center; gap: 16px; border-bottom: 1px solid var(--hairline); }
 .technology-number { color: var(--terracotta); font: 14px var(--serif); }
 .technology-icon { width: 44px; height: 44px; display: grid; place-items: center; color: var(--olive); background: #efebdf; border-radius: 50%; }
 .technology-card-copy { display: grid; gap: 5px; }
 .technology-card-copy strong { color: var(--olive); font: 22px/1.15 var(--serif); }
 .technology-card-copy small { color: #797568; font-size: 11px; line-height: 1.5; }
 .technology-card-copy em { color: var(--terracotta); font-size: 9px; font-style: normal; }
-.technology-card > svg { color: var(--olive); }
 .technology-network { position: absolute; right: -50px; bottom: -40px; width: min(44vw, 500px); opacity: .17; }
 .technology-network path { fill: none; stroke: var(--terracotta); stroke-width: 2; }
 .technology-network circle { fill: var(--olive); }
@@ -484,13 +482,12 @@ a.search-result:hover { background: #f2ecdf; }
   .spaces-bottom { align-items: flex-start; flex-direction: column; gap: 15px; margin-top: 24px; }
   .spaces-bottom p { font-size: 9px; }
   .technology-layout { grid-template-columns: 1fr; gap: 34px; }
-  .technology-card { min-height: 111px; grid-template-columns: 22px 39px 1fr 17px; gap: 10px; }
+  .technology-card { min-height: 111px; grid-template-columns: 22px 39px 1fr; gap: 10px; }
   .technology-number { font-size: 11px; }
   .technology-icon { width: 37px; height: 37px; }
   .technology-icon svg { width: 22px; height: 22px; }
   .technology-card-copy strong { font-size: 18px; }
   .technology-card-copy small { font-size: 10px; }
-  .technology-card > svg { width: 16px; }
   .technology-network { width: 80vw; right: -40px; bottom: 28%; }
   .gallery-filters { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 0 20px 6px; scrollbar-width: none; }
   .gallery-filters::-webkit-scrollbar { display: none; }

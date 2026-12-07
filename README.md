@@ -25,7 +25,7 @@ En ese caso, abre `http://localhost:3100`.
 pnpm build
 ```
 
-Next.js exporta el sitio estático y las páginas de detalle de tecnología a `out/`. Las especialidades se presentan como tarjetas informativas con su definición, sin enlaces ni páginas ampliadas. El contenido público está centralizado en `data/site-content.ts` y tipado en `types/index.ts`. Los contratos para una futura API o CMS están preparados en `types/cms.ts`. Las ilustraciones en `components/Artwork.tsx` son conceptos visuales: sustitúyelas por fotografías autorizadas de las instalaciones antes de presentar imágenes reales del centro.
+Next.js exporta el sitio estático a `out/`. Las especialidades y las opciones de tecnología se presentan como tarjetas informativas con su definición, sin enlaces ni páginas ampliadas, también en la búsqueda. El contenido público está centralizado en `data/site-content.ts` y tipado en `types/index.ts`. Los contratos para una futura API o CMS están preparados en `types/cms.ts`. Las ilustraciones en `components/Artwork.tsx` son conceptos visuales: sustitúyelas por fotografías autorizadas de las instalaciones antes de presentar imágenes reales del centro.
 
 La sección de contacto muestra San Francisco de Macorís y el teléfono indicado, `809-123-4567`, con enlace de llamada. El número se configura en `lib/site-config.ts`. Se retiraron el correo, las redes sociales y los avisos de demostración. El isotipo se utiliza en la cabecera, la portada, el bloque de Nosotros, el pie y el favicon; su archivo vectorial está en `public/sinara-isotipo.svg`. No hay formularios de captación, citas, inicio de sesión ni diagnóstico.
 

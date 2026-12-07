@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
 import { publishedItems as items } from "@/lib/content";
 import { Icon } from "@/components/Icon";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -17,8 +16,8 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   const results = useMemo(() => {
     if (!normalizedQuery) return [];
     const contentResults = items
-      .filter((item) => `${item.name[locale]} ${item.description[locale]} ${item.category === "specialty" ? "" : item.detailIntro[locale]}`.toLocaleLowerCase(locale).includes(normalizedQuery))
-      .map((item) => ({ id: item.id, label: item.name[locale], description: item.description[locale], category: item.category, href: item.category === "specialty" ? null : `/detalles/${item.id}/`, icon: item.icon }));
+      .filter((item) => `${item.name[locale]} ${item.description[locale]}`.toLocaleLowerCase(locale).includes(normalizedQuery))
+      .map((item) => ({ id: item.id, label: item.name[locale], description: item.description[locale], category: item.category, icon: item.icon }));
     return contentResults.slice(0, 12);
   }, [locale, normalizedQuery]);
 
@@ -74,15 +73,12 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
           {groups.map((category) => (
             <div className="search-group" key={category}>
               <h3>{categoryNames[category]}</h3>
-              {results.filter((result) => result.category === category).map((result) => {
-                const content = <>
+              {results.filter((result) => result.category === category).map((result) => (
+                <article className="search-result search-result-static" key={result.id}>
                   <span className="search-result-icon"><Icon name={result.icon} size={19} /></span>
                   <span className="search-result-copy"><strong>{result.label}</strong><small>{result.description}</small></span>
-                </>;
-                return result.href
-                  ? <Link className="search-result" href={result.href} onClick={onClose} key={result.id}>{content}<Icon name="arrow" size={18} /></Link>
-                  : <article className="search-result search-result-static" key={result.id}>{content}</article>;
-              })}
+                </article>
+              ))}
             </div>
           ))}
         </div>
