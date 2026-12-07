@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { navigation } from "@/lib/content";
 import { Logo } from "@/components/Logo";
-import { Icon } from "@/components/Icon";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export function Footer() {
@@ -20,21 +19,10 @@ export function Footer() {
       <div className="footer-brand-block">
         <Logo />
         <p className="footer-tagline">— {t.tagline} —</p>
-        <p className="footer-note">{t.footerNote}</p>
       </div>
       <div className="footer-column">
         <h2>{t.footerLinks}</h2>
         <nav aria-label={t.footerLinks}>{navigation[locale].map((link) => <Link href={link.href} key={link.href}>{link.label}</Link>)}</nav>
-      </div>
-      <div className="footer-column footer-social">
-        <h2>{t.follow}</h2>
-        <p>{t.socialPending}</p>
-        <div className="social-placeholder" aria-label={t.socialPending}>
-          <span><Icon name="instagram" size={19} /></span>
-          <span><Icon name="facebook" size={18} /></span>
-          <span><Icon name="youtube" size={18} /></span>
-        </div>
-        <span className="footer-social-caption">{locale === "es" ? "Perfiles de ejemplo · no son enlaces oficiales" : "Example profiles · not official links"}</span>
       </div>
     </div>
     <div className="footer-bottom">

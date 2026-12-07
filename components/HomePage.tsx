@@ -1,13 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
-import { publicAsset } from "@/lib/site-config";
+import { contactPhone } from "@/lib/site-config";
 import { navigation } from "@/lib/content";
 import { useLanguage } from "@/components/LanguageProvider";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Icon } from "@/components/Icon";
-import { Artwork } from "@/components/Artwork";
+import { Isotipo, Logo } from "@/components/Logo";
 
 export function HomePage() {
   const { locale, t } = useLanguage();
@@ -18,8 +17,7 @@ export function HomePage() {
       <div className="container hero-container">
         <div className="hero-copy">
           <p className="hero-eyebrow"><span className="eyebrow-node" />{t.heroEyebrow}</p>
-          <div className="hero-brand"><Image src={publicAsset("/sinara-logo.png")} alt="SINARA" width={1905} height={825} preload /></div>
-          <p className="hero-brand-caption">{t.brandDescriptor}</p>
+          <div className="hero-brand"><Logo className="brand-hero" /></div>
           <h1 id="hero-title">{t.heroTitle}</h1>
           <p className="hero-description">{t.heroDescription}</p>
           <div className="hero-actions">
@@ -64,10 +62,7 @@ export function HomePage() {
           </div>
         </div>
         <div className="about-visual">
-          <div className="about-letter" aria-hidden="true">S</div>
-          <div className="about-art"><Artwork scene="hall" /></div>
-          <svg className="about-orbit" viewBox="0 0 320 320" fill="none" aria-hidden="true"><circle cx="160" cy="160" r="142" /><path d="M35 89c75-87 116-63 168-2 30 35 53 45 95 28" /><circle cx="37" cy="88" r="7" /><circle cx="203" cy="87" r="8" /><circle cx="297" cy="115" r="7" /></svg>
-          <span className="art-caption">{t.conceptLabel}</span>
+          <Isotipo className="about-isotipo" />
         </div>
       </div>
     </section>
@@ -75,14 +70,10 @@ export function HomePage() {
     <section className="contact-section" id="contacto" aria-labelledby="contact-title">
       <div className="contact-curve" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 75c156-60 250-54 406-7s286 34 432-21 345-69 602-1v74H0Z"/><path d="M0 75c156-60 250-54 406-7s286 34 432-21 345-69 602-1"/></svg></div>
       <div className="container contact-layout">
-        <div className="contact-copy"><SectionHeading eyebrow={t.contactEyebrow} title={t.contactTitle} description={t.contactDescription} titleId="contact-title" tone="light" />
-          <p className="contact-note"><span />{t.contactNote}</p>
-        </div>
+        <div className="contact-copy"><SectionHeading eyebrow={t.contactEyebrow} title={t.contactTitle} description={t.contactDescription} titleId="contact-title" tone="light" /></div>
         <div className="contact-details">
-          <div className="contact-detail"><span><Icon name="pin" size={21} /></span><div><small>{t.address}</small><p>{t.locationPending}</p></div></div>
-          <div className="contact-detail"><span><Icon name="phone" size={21} /></span><div><small>{t.phone}</small><p>{t.phonePending}</p></div></div>
-          <div className="contact-detail"><span><Icon name="mail" size={21} /></span><div><small>{t.email}</small><p>{t.emailPending}</p></div></div>
-          <div className="contact-detail"><span><Icon name="heart" size={21} /></span><div><small>{t.social}</small><p>{t.socialPending}</p></div></div>
+          <div className="contact-detail"><span><Icon name="pin" size={21} /></span><div><small>{t.address}</small><p>{t.location}</p></div></div>
+          <div className="contact-detail"><span><Icon name="phone" size={21} /></span><div><small>{t.phone}</small><p><a href={contactPhone.href}>{contactPhone.display}</a></p></div></div>
         </div>
       </div>
     </section>

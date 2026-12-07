@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { publishedItems as items } from "@/lib/content";
+import { detailItems as items } from "@/lib/content";
 import { siteUrl as baseUrl } from "@/lib/site-config";
 
 export const dynamic = "force-static";

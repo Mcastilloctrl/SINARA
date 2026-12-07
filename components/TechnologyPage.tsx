@@ -19,11 +19,11 @@ export function TechnologyPage() {
         </nav>
       </div>
       <div className="container technology-layout">
-        <div className="technology-copy"><SectionHeading as="h1" eyebrow={t.technologyEyebrow} title={t.technologyTitle} description={t.technologyDescription} titleId="technology-title" /><p className="technology-note"><Icon name="spark" size={20} />{t.pending}</p></div>
+        <div className="technology-copy"><SectionHeading as="h1" eyebrow={t.technologyEyebrow} title={t.technologyTitle} description={t.technologyDescription} titleId="technology-title" /></div>
         <div className="technology-list">
           {technology.map((item, index) => <Link href={`/detalles/${item.id}/`} className="technology-card" key={item.id}>
             <span className="technology-number">0{index + 1}</span><span className="technology-icon"><Icon name={item.icon} size={27} /></span>
-            <span className="technology-card-copy"><strong>{item.name[locale]}</strong><small>{item.description[locale]}</small><em>{t.pending}</em></span>
+            <span className="technology-card-copy"><strong>{item.name[locale]}</strong><small>{item.description[locale]}</small></span>
             <Icon name="arrow" size={18} />
           </Link>)}
         </div>

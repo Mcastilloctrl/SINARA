@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 180 840 840" fill="none">
+  <title>Isotipo SINARA</title>
+  <defs>
+    <linearGradient id="orbit-right" x1="862" y1="679" x2="802" y2="889" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b64e2a"/>
+      <stop offset="1" stop-color="#8e7c6a"/>
+    </linearGradient>
+    <linearGradient id="orbit-bottom" x1="179" y1="719" x2="727" y2="969" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4c5140"/>
+      <stop offset="1" stop-color="#8e7c6a"/>
+    </linearGradient>
+  </defs>
+  <path d="M155 555C179 360 353 191 545 207c42 0 80 10 116 25" stroke="#b64e2a" stroke-width="13"/>
+  <path d="M763 291c123 111 185 304 118 478-18 47-45 84-82 114" stroke="url(#orbit-right)" stroke-width="13"/>
+  <path d="M727 945c-168 103-365 50-488-111-43-56-68-109-79-163" stroke="url(#orbit-bottom)" stroke-width="13"/>
+  <circle cx="719" cy="255" r="61" fill="#b64e2a"/>
+  <circle cx="163" cy="613" r="53" fill="#343c29"/>
+  <circle cx="773" cy="918" r="49" fill="#8e7c6a"/>
+  <path d="M690 328c-16 18-37 5-69-8-68-28-150-20-211 13-60 32-90 87-75 136 17 61 88 104 164 143 77 39 137 67 171 116 56 80 13 172-74 215 83-15 147-72 165-137 23-82-25-148-105-200-53-35-107-57-160-87-58-33-88-70-85-119 2-42 30-75 75-81 64-10 129 22 163 78 16 26 25 57 33 86h9V328Z" fill="#343c29"/>
+  <path d="M412 630c-69 15-127 64-139 121-16 75 34 140 111 165 62 21 120 13 165-12 29-16 48-40 55-70l-10-2c-9 33-29 57-60 68-59 24-127 3-167-42-47-52-31-139 10-187 10-12 22-26 35-41Z" fill="#343c29"/>
+  <path d="M584 733c10 12 12 24 12 38l-10 1c3-13 2-26-2-39Z" fill="#343c29"/>
+  <circle cx="591" cy="799" r="38" fill="#343c29"/>
+</svg>

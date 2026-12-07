@@ -24,7 +24,6 @@ export function SpecialtiesPage() {
           <ItemCard item={item} locale={locale} actionLabel={t.detailLink} />
         </div>)}
       </div>
-      <div className="specialty-bottom"><span className="fine-line" /><p>{locale === "es" ? "La atención y el contenido clínico deben ser confirmados por el centro." : "Care details and clinical content must be confirmed by the centre."}</p></div>
     </div>
   </section>;
 }

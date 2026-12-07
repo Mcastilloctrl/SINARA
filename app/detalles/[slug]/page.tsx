@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DetailPage } from "@/components/DetailPage";
-import { publishedItems as items } from "@/lib/content";
+import { detailItems as items } from "@/lib/content";
 
 type Props = { params: Promise<{ slug: string }> };
 
